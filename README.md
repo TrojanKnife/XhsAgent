@@ -1,46 +1,46 @@
-# XhsAgent - Xiaohongshu OpenClaw Skill
+# XhsAgent - 小红书 OpenClaw Skill
 
-Login and post to Xiaohongshu (RED) using OpenClaw browser automation.
+使用 OpenClaw 浏览器自动化功能登录和发布小红书帖子。
 
-## Features
+## 功能
 
-- ✅ QR code login (AI sends QR code, you scan)
-- ✅ Auto-save login session
-- ✅ Post images and text
-- ✅ No configuration needed (uses default browser profile)
+- ✅ 二维码登录（AI 发送二维码，你扫码）
+- ✅ 自动保存登录状态
+- ✅ 发布图文帖子
+- ✅ 无需配置（使用默认浏览器 profile）
 
-## Quick Start
+## 快速开始
 
-1. Make sure OpenClaw is installed
-2. Ask AI to use this skill
-3. AI will open browser and show login QR code
-4. Scan QR code with Xiaohongshu app
-5. Tell AI "done" or "scanned"
-6. AI verifies login and saves session
+1. 确保已安装 OpenClaw
+2. 让 AI 使用此 skill
+3. AI 会打开浏览器并展示登录二维码
+4. 你用小红书 App 扫码登录
+5. 告诉 AI "好了" 或 "已扫描"
+6. 登录成功后 AI 会保存会话
 
-Now you can ask AI to post for you!
+之后就可以让 AI 帮你发帖了！
 
-## Login Flow
+## 登录流程
 
 ```
-AI opens Xiaohongshu → AI shows QR code → You scan → Tell AI "done" → AI verifies and saves
+AI 打开小红书 → AI 截图二维码 → 你扫码 → 告诉 AI "好了" → AI 验证并保存
 ```
 
-## Usage Examples
+## 使用示例
 
-Ask AI to:
+让 AI 执行以下操作：
 
-- "Login to Xiaohongshu"
-- "Post a note with title xxx and content xxx"
-- "Upload images and publish"
+- "帮我登录小红书"
+- "发一个笔记，标题是 xxx，内容是 xxx"
+- "上传图片并发布"
 
-## Technical Details
+## 技术细节
 
-- Uses OpenClaw built-in browser tool
-- No config file changes required
-- Uses "openclaw" browser profile by default
-- Session cookies auto-persist
+- 使用 OpenClaw 内置浏览器工具
+- 无需修改任何配置文件
+- 默认使用 "openclaw" 浏览器 profile
+- 会话 cookies 自动持久化
 
-## More Info
+## 更多信息
 
-See [SKILL.md](./SKILL.md)
+详见 [SKILL.md](./SKILL.md)
