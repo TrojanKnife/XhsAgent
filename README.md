@@ -1,30 +1,46 @@
-# Xiaohongshu Browser Profile
+# XhsAgent - Xiaohongshu OpenClaw Skill
 
-This file contains instructions for Xiaohongshu automation using OpenClaw's browser tool.
+Login and post to Xiaohongshu (RED) using OpenClaw browser automation.
 
-## No Configuration Required
+## Features
 
-OpenClaw uses a default browser profile automatically. No configuration changes needed.
+- ✅ QR code login (AI sends QR code, you scan)
+- ✅ Auto-save login session
+- ✅ Post images and text
+- ✅ No configuration needed (uses default browser profile)
 
-## Usage
+## Quick Start
 
-The agent will use the default "openclaw" browser profile to:
-1. Login to xiaohongshu.com (QR code)
-2. Maintain session cookies
-3. Create and publish posts
-4. Check post status
+1. Make sure OpenClaw is installed
+2. Ask AI to use this skill
+3. AI will open browser and show login QR code
+4. Scan QR code with Xiaohongshu app
+5. Tell AI "done" or "scanned"
+6. AI verifies login and saves session
 
-## Login Process
+Now you can ask AI to post for you!
 
-1. Agent navigates to xiaohongshu.com
-2. Agent clicks login and selects QR code login
-3. Agent takes snapshot and shows you the QR code
-4. You scan the QR code with your Xiaohongshu app
-5. You tell agent "done" or "scanned"
-6. Agent verifies login and saves cookies
+## Login Flow
 
-## Tips
+```
+AI opens Xiaohongshu → AI shows QR code → You scan → Tell AI "done" → AI verifies and saves
+```
 
-- The profile maintains login state across sessions
-- If login expires, the agent will guide you through re-login
-- Use QR code login for most reliable web authentication
+## Usage Examples
+
+Ask AI to:
+
+- "Login to Xiaohongshu"
+- "Post a note with title xxx and content xxx"
+- "Upload images and publish"
+
+## Technical Details
+
+- Uses OpenClaw built-in browser tool
+- No config file changes required
+- Uses "openclaw" browser profile by default
+- Session cookies auto-persist
+
+## More Info
+
+See [SKILL.md](./SKILL.md)
